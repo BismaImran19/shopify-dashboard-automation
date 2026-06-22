@@ -1,0 +1,1104 @@
+{
+  "customers": [
+    {
+      "id": 2001,
+      "email": "customer1@example.com",
+      "total_spent": "351.37",
+      "orders_count": 5,
+      "created_at": "2025-08-26",
+      "default_address": {
+        "city": "Karachi",
+        "country": "Pakistan"
+      }
+    },
+    {
+      "id": 2002,
+      "email": "customer2@example.com",
+      "total_spent": "803.7",
+      "orders_count": 4,
+      "created_at": "2026-06-17",
+      "default_address": {
+        "city": "Karachi",
+        "country": "Pakistan"
+      }
+    },
+    {
+      "id": 2003,
+      "email": "customer3@example.com",
+      "total_spent": "1170.53",
+      "orders_count": 12,
+      "created_at": "2025-10-21",
+      "default_address": {
+        "city": "Karachi",
+        "country": "Pakistan"
+      }
+    },
+    {
+      "id": 2004,
+      "email": "customer4@example.com",
+      "total_spent": "1200.5",
+      "orders_count": 6,
+      "created_at": "2026-05-07",
+      "default_address": {
+        "city": "Toronto",
+        "country": "Canada"
+      }
+    },
+    {
+      "id": 2005,
+      "email": "customer5@example.com",
+      "total_spent": "332.24",
+      "orders_count": 2,
+      "created_at": "2025-07-05",
+      "default_address": {
+        "city": "Lahore",
+        "country": "Pakistan"
+      }
+    },
+    {
+      "id": 2006,
+      "email": "customer6@example.com",
+      "total_spent": "690.08",
+      "orders_count": 13,
+      "created_at": "2025-08-05",
+      "default_address": {
+        "city": "Dubai",
+        "country": "United Arab Emirates"
+      }
+    },
+    {
+      "id": 2007,
+      "email": "customer7@example.com",
+      "total_spent": "138.35",
+      "orders_count": 11,
+      "created_at": "2026-04-04",
+      "default_address": {
+        "city": "Karachi",
+        "country": "Pakistan"
+      }
+    },
+    {
+      "id": 2008,
+      "email": "customer8@example.com",
+      "total_spent": "1081.98",
+      "orders_count": 2,
+      "created_at": "2026-04-18",
+      "default_address": {
+        "city": "Toronto",
+        "country": "Canada"
+      }
+    },
+    {
+      "id": 2009,
+      "email": "customer9@example.com",
+      "total_spent": "480.7",
+      "orders_count": 9,
+      "created_at": "2025-07-26",
+      "default_address": {
+        "city": "London",
+        "country": "United Kingdom"
+      }
+    },
+    {
+      "id": 2010,
+      "email": "customer10@example.com",
+      "total_spent": "707.69",
+      "orders_count": 15,
+      "created_at": "2025-11-09",
+      "default_address": {
+        "city": "Sydney",
+        "country": "Australia"
+      }
+    },
+    {
+      "id": 2011,
+      "email": "customer11@example.com",
+      "total_spent": "402.07",
+      "orders_count": 12,
+      "created_at": "2025-12-10",
+      "default_address": {
+        "city": "Toronto",
+        "country": "Canada"
+      }
+    },
+    {
+      "id": 2012,
+      "email": "customer12@example.com",
+      "total_spent": "1454.31",
+      "orders_count": 5,
+      "created_at": "2026-06-01",
+      "default_address": {
+        "city": "New York",
+        "country": "United States"
+      }
+    },
+    {
+      "id": 2013,
+      "email": "customer13@example.com",
+      "total_spent": "1419.12",
+      "orders_count": 9,
+      "created_at": "2026-01-22",
+      "default_address": {
+        "city": "London",
+        "country": "United Kingdom"
+      }
+    },
+    {
+      "id": 2014,
+      "email": "customer14@example.com",
+      "total_spent": "1400.13",
+      "orders_count": 4,
+      "created_at": "2025-09-04",
+      "default_address": {
+        "city": "Dubai",
+        "country": "United Arab Emirates"
+      }
+    },
+    {
+      "id": 2015,
+      "email": "customer15@example.com",
+      "total_spent": "1096.37",
+      "orders_count": 6,
+      "created_at": "2025-10-25",
+      "default_address": {
+        "city": "Lahore",
+        "country": "Pakistan"
+      }
+    },
+    {
+      "id": 2016,
+      "email": "customer16@example.com",
+      "total_spent": "1737.97",
+      "orders_count": 10,
+      "created_at": "2025-09-11",
+      "default_address": {
+        "city": "New York",
+        "country": "United States"
+      }
+    },
+    {
+      "id": 2017,
+      "email": "customer17@example.com",
+      "total_spent": "156.38",
+      "orders_count": 3,
+      "created_at": "2025-11-03",
+      "default_address": {
+        "city": "Lahore",
+        "country": "Pakistan"
+      }
+    },
+    {
+      "id": 2018,
+      "email": "customer18@example.com",
+      "total_spent": "1642.45",
+      "orders_count": 9,
+      "created_at": "2025-12-16",
+      "default_address": {
+        "city": "New York",
+        "country": "United States"
+      }
+    },
+    {
+      "id": 2019,
+      "email": "customer19@example.com",
+      "total_spent": "21.43",
+      "orders_count": 11,
+      "created_at": "2025-10-05",
+      "default_address": {
+        "city": "London",
+        "country": "United Kingdom"
+      }
+    },
+    {
+      "id": 2020,
+      "email": "customer20@example.com",
+      "total_spent": "1472.64",
+      "orders_count": 15,
+      "created_at": "2026-06-12",
+      "default_address": {
+        "city": "London",
+        "country": "United Kingdom"
+      }
+    },
+    {
+      "id": 2021,
+      "email": "customer21@example.com",
+      "total_spent": "1716.52",
+      "orders_count": 13,
+      "created_at": "2025-08-08",
+      "default_address": {
+        "city": "Dubai",
+        "country": "United Arab Emirates"
+      }
+    },
+    {
+      "id": 2022,
+      "email": "customer22@example.com",
+      "total_spent": "654.97",
+      "orders_count": 2,
+      "created_at": "2025-07-19",
+      "default_address": {
+        "city": "Lahore",
+        "country": "Pakistan"
+      }
+    },
+    {
+      "id": 2023,
+      "email": "customer23@example.com",
+      "total_spent": "1641.72",
+      "orders_count": 4,
+      "created_at": "2025-09-26",
+      "default_address": {
+        "city": "Dubai",
+        "country": "United Arab Emirates"
+      }
+    },
+    {
+      "id": 2024,
+      "email": "customer24@example.com",
+      "total_spent": "1005.15",
+      "orders_count": 9,
+      "created_at": "2026-04-04",
+      "default_address": {
+        "city": "Toronto",
+        "country": "Canada"
+      }
+    },
+    {
+      "id": 2025,
+      "email": "customer25@example.com",
+      "total_spent": "580.6",
+      "orders_count": 7,
+      "created_at": "2025-07-28",
+      "default_address": {
+        "city": "Dubai",
+        "country": "United Arab Emirates"
+      }
+    },
+    {
+      "id": 2026,
+      "email": "customer26@example.com",
+      "total_spent": "238.72",
+      "orders_count": 9,
+      "created_at": "2025-07-19",
+      "default_address": {
+        "city": "New York",
+        "country": "United States"
+      }
+    },
+    {
+      "id": 2027,
+      "email": "customer27@example.com",
+      "total_spent": "106.68",
+      "orders_count": 3,
+      "created_at": "2026-03-22",
+      "default_address": {
+        "city": "Karachi",
+        "country": "Pakistan"
+      }
+    },
+    {
+      "id": 2028,
+      "email": "customer28@example.com",
+      "total_spent": "81.92",
+      "orders_count": 2,
+      "created_at": "2025-10-16",
+      "default_address": {
+        "city": "Sydney",
+        "country": "Australia"
+      }
+    },
+    {
+      "id": 2029,
+      "email": "customer29@example.com",
+      "total_spent": "215.53",
+      "orders_count": 10,
+      "created_at": "2025-07-28",
+      "default_address": {
+        "city": "Lahore",
+        "country": "Pakistan"
+      }
+    },
+    {
+      "id": 2030,
+      "email": "customer30@example.com",
+      "total_spent": "789.43",
+      "orders_count": 8,
+      "created_at": "2025-09-25",
+      "default_address": {
+        "city": "Sydney",
+        "country": "Australia"
+      }
+    },
+    {
+      "id": 2031,
+      "email": "customer31@example.com",
+      "total_spent": "1408.6",
+      "orders_count": 5,
+      "created_at": "2026-05-27",
+      "default_address": {
+        "city": "Dubai",
+        "country": "United Arab Emirates"
+      }
+    },
+    {
+      "id": 2032,
+      "email": "customer32@example.com",
+      "total_spent": "457.03",
+      "orders_count": 12,
+      "created_at": "2026-05-16",
+      "default_address": {
+        "city": "New York",
+        "country": "United States"
+      }
+    },
+    {
+      "id": 2033,
+      "email": "customer33@example.com",
+      "total_spent": "1861.82",
+      "orders_count": 4,
+      "created_at": "2025-07-21",
+      "default_address": {
+        "city": "Karachi",
+        "country": "Pakistan"
+      }
+    },
+    {
+      "id": 2034,
+      "email": "customer34@example.com",
+      "total_spent": "1858.24",
+      "orders_count": 14,
+      "created_at": "2026-05-12",
+      "default_address": {
+        "city": "London",
+        "country": "United Kingdom"
+      }
+    },
+    {
+      "id": 2035,
+      "email": "customer35@example.com",
+      "total_spent": "1606.02",
+      "orders_count": 1,
+      "created_at": "2025-12-19",
+      "default_address": {
+        "city": "London",
+        "country": "United Kingdom"
+      }
+    },
+    {
+      "id": 2036,
+      "email": "customer36@example.com",
+      "total_spent": "1492.09",
+      "orders_count": 15,
+      "created_at": "2025-11-21",
+      "default_address": {
+        "city": "Dubai",
+        "country": "United Arab Emirates"
+      }
+    },
+    {
+      "id": 2037,
+      "email": "customer37@example.com",
+      "total_spent": "750.76",
+      "orders_count": 12,
+      "created_at": "2026-05-23",
+      "default_address": {
+        "city": "Sydney",
+        "country": "Australia"
+      }
+    },
+    {
+      "id": 2038,
+      "email": "customer38@example.com",
+      "total_spent": "1241.53",
+      "orders_count": 9,
+      "created_at": "2026-06-01",
+      "default_address": {
+        "city": "Sydney",
+        "country": "Australia"
+      }
+    },
+    {
+      "id": 2039,
+      "email": "customer39@example.com",
+      "total_spent": "159.37",
+      "orders_count": 5,
+      "created_at": "2026-05-13",
+      "default_address": {
+        "city": "Toronto",
+        "country": "Canada"
+      }
+    },
+    {
+      "id": 2040,
+      "email": "customer40@example.com",
+      "total_spent": "1921.96",
+      "orders_count": 2,
+      "created_at": "2026-05-01",
+      "default_address": {
+        "city": "Lahore",
+        "country": "Pakistan"
+      }
+    },
+    {
+      "id": 2041,
+      "email": "customer41@example.com",
+      "total_spent": "477.42",
+      "orders_count": 7,
+      "created_at": "2026-03-16",
+      "default_address": {
+        "city": "Toronto",
+        "country": "Canada"
+      }
+    },
+    {
+      "id": 2042,
+      "email": "customer42@example.com",
+      "total_spent": "1061.86",
+      "orders_count": 4,
+      "created_at": "2025-09-03",
+      "default_address": {
+        "city": "Lahore",
+        "country": "Pakistan"
+      }
+    },
+    {
+      "id": 2043,
+      "email": "customer43@example.com",
+      "total_spent": "1896.06",
+      "orders_count": 9,
+      "created_at": "2025-09-09",
+      "default_address": {
+        "city": "Toronto",
+        "country": "Canada"
+      }
+    },
+    {
+      "id": 2044,
+      "email": "customer44@example.com",
+      "total_spent": "1497.29",
+      "orders_count": 13,
+      "created_at": "2025-07-30",
+      "default_address": {
+        "city": "London",
+        "country": "United Kingdom"
+      }
+    },
+    {
+      "id": 2045,
+      "email": "customer45@example.com",
+      "total_spent": "728.77",
+      "orders_count": 8,
+      "created_at": "2025-06-27",
+      "default_address": {
+        "city": "Dubai",
+        "country": "United Arab Emirates"
+      }
+    },
+    {
+      "id": 2046,
+      "email": "customer46@example.com",
+      "total_spent": "865.61",
+      "orders_count": 2,
+      "created_at": "2026-03-28",
+      "default_address": {
+        "city": "Toronto",
+        "country": "Canada"
+      }
+    },
+    {
+      "id": 2047,
+      "email": "customer47@example.com",
+      "total_spent": "377.19",
+      "orders_count": 7,
+      "created_at": "2025-10-06",
+      "default_address": {
+        "city": "Sydney",
+        "country": "Australia"
+      }
+    },
+    {
+      "id": 2048,
+      "email": "customer48@example.com",
+      "total_spent": "1321.91",
+      "orders_count": 9,
+      "created_at": "2025-08-18",
+      "default_address": {
+        "city": "New York",
+        "country": "United States"
+      }
+    },
+    {
+      "id": 2049,
+      "email": "customer49@example.com",
+      "total_spent": "1868.37",
+      "orders_count": 15,
+      "created_at": "2026-01-11",
+      "default_address": {
+        "city": "London",
+        "country": "United Kingdom"
+      }
+    },
+    {
+      "id": 2050,
+      "email": "customer50@example.com",
+      "total_spent": "1983.1",
+      "orders_count": 6,
+      "created_at": "2025-12-13",
+      "default_address": {
+        "city": "Dubai",
+        "country": "United Arab Emirates"
+      }
+    },
+    {
+      "id": 2051,
+      "email": "customer51@example.com",
+      "total_spent": "1533.09",
+      "orders_count": 7,
+      "created_at": "2026-01-07",
+      "default_address": {
+        "city": "London",
+        "country": "United Kingdom"
+      }
+    },
+    {
+      "id": 2052,
+      "email": "customer52@example.com",
+      "total_spent": "496.63",
+      "orders_count": 9,
+      "created_at": "2026-03-04",
+      "default_address": {
+        "city": "Dubai",
+        "country": "United Arab Emirates"
+      }
+    },
+    {
+      "id": 2053,
+      "email": "customer53@example.com",
+      "total_spent": "1536.1",
+      "orders_count": 15,
+      "created_at": "2026-02-11",
+      "default_address": {
+        "city": "London",
+        "country": "United Kingdom"
+      }
+    },
+    {
+      "id": 2054,
+      "email": "customer54@example.com",
+      "total_spent": "1924.07",
+      "orders_count": 8,
+      "created_at": "2025-11-30",
+      "default_address": {
+        "city": "New York",
+        "country": "United States"
+      }
+    },
+    {
+      "id": 2055,
+      "email": "customer55@example.com",
+      "total_spent": "1458.1",
+      "orders_count": 5,
+      "created_at": "2025-08-20",
+      "default_address": {
+        "city": "Karachi",
+        "country": "Pakistan"
+      }
+    },
+    {
+      "id": 2056,
+      "email": "customer56@example.com",
+      "total_spent": "1044.87",
+      "orders_count": 15,
+      "created_at": "2026-01-18",
+      "default_address": {
+        "city": "Karachi",
+        "country": "Pakistan"
+      }
+    },
+    {
+      "id": 2057,
+      "email": "customer57@example.com",
+      "total_spent": "614.66",
+      "orders_count": 4,
+      "created_at": "2026-03-04",
+      "default_address": {
+        "city": "Karachi",
+        "country": "Pakistan"
+      }
+    },
+    {
+      "id": 2058,
+      "email": "customer58@example.com",
+      "total_spent": "643.51",
+      "orders_count": 13,
+      "created_at": "2025-07-03",
+      "default_address": {
+        "city": "Sydney",
+        "country": "Australia"
+      }
+    },
+    {
+      "id": 2059,
+      "email": "customer59@example.com",
+      "total_spent": "566.4",
+      "orders_count": 9,
+      "created_at": "2025-10-03",
+      "default_address": {
+        "city": "Sydney",
+        "country": "Australia"
+      }
+    },
+    {
+      "id": 2060,
+      "email": "customer60@example.com",
+      "total_spent": "1149.92",
+      "orders_count": 10,
+      "created_at": "2026-04-03",
+      "default_address": {
+        "city": "Dubai",
+        "country": "United Arab Emirates"
+      }
+    },
+    {
+      "id": 2061,
+      "email": "customer61@example.com",
+      "total_spent": "94.72",
+      "orders_count": 6,
+      "created_at": "2026-04-03",
+      "default_address": {
+        "city": "Karachi",
+        "country": "Pakistan"
+      }
+    },
+    {
+      "id": 2062,
+      "email": "customer62@example.com",
+      "total_spent": "544.68",
+      "orders_count": 15,
+      "created_at": "2025-08-27",
+      "default_address": {
+        "city": "Lahore",
+        "country": "Pakistan"
+      }
+    },
+    {
+      "id": 2063,
+      "email": "customer63@example.com",
+      "total_spent": "481.33",
+      "orders_count": 13,
+      "created_at": "2026-01-19",
+      "default_address": {
+        "city": "Lahore",
+        "country": "Pakistan"
+      }
+    },
+    {
+      "id": 2064,
+      "email": "customer64@example.com",
+      "total_spent": "1149.56",
+      "orders_count": 10,
+      "created_at": "2026-03-02",
+      "default_address": {
+        "city": "Karachi",
+        "country": "Pakistan"
+      }
+    },
+    {
+      "id": 2065,
+      "email": "customer65@example.com",
+      "total_spent": "172.86",
+      "orders_count": 6,
+      "created_at": "2025-10-17",
+      "default_address": {
+        "city": "Toronto",
+        "country": "Canada"
+      }
+    },
+    {
+      "id": 2066,
+      "email": "customer66@example.com",
+      "total_spent": "986.79",
+      "orders_count": 15,
+      "created_at": "2025-07-03",
+      "default_address": {
+        "city": "Lahore",
+        "country": "Pakistan"
+      }
+    },
+    {
+      "id": 2067,
+      "email": "customer67@example.com",
+      "total_spent": "1160.94",
+      "orders_count": 15,
+      "created_at": "2026-05-04",
+      "default_address": {
+        "city": "Toronto",
+        "country": "Canada"
+      }
+    },
+    {
+      "id": 2068,
+      "email": "customer68@example.com",
+      "total_spent": "1291.66",
+      "orders_count": 1,
+      "created_at": "2025-08-30",
+      "default_address": {
+        "city": "Dubai",
+        "country": "United Arab Emirates"
+      }
+    },
+    {
+      "id": 2069,
+      "email": "customer69@example.com",
+      "total_spent": "175.39",
+      "orders_count": 1,
+      "created_at": "2026-01-01",
+      "default_address": {
+        "city": "London",
+        "country": "United Kingdom"
+      }
+    },
+    {
+      "id": 2070,
+      "email": "customer70@example.com",
+      "total_spent": "1761.99",
+      "orders_count": 7,
+      "created_at": "2025-11-20",
+      "default_address": {
+        "city": "New York",
+        "country": "United States"
+      }
+    },
+    {
+      "id": 2071,
+      "email": "customer71@example.com",
+      "total_spent": "258.67",
+      "orders_count": 13,
+      "created_at": "2026-02-25",
+      "default_address": {
+        "city": "Sydney",
+        "country": "Australia"
+      }
+    },
+    {
+      "id": 2072,
+      "email": "customer72@example.com",
+      "total_spent": "1312.5",
+      "orders_count": 10,
+      "created_at": "2026-06-16",
+      "default_address": {
+        "city": "Toronto",
+        "country": "Canada"
+      }
+    },
+    {
+      "id": 2073,
+      "email": "customer73@example.com",
+      "total_spent": "1559.29",
+      "orders_count": 7,
+      "created_at": "2026-05-25",
+      "default_address": {
+        "city": "Toronto",
+        "country": "Canada"
+      }
+    },
+    {
+      "id": 2074,
+      "email": "customer74@example.com",
+      "total_spent": "1058.28",
+      "orders_count": 6,
+      "created_at": "2025-09-18",
+      "default_address": {
+        "city": "New York",
+        "country": "United States"
+      }
+    },
+    {
+      "id": 2075,
+      "email": "customer75@example.com",
+      "total_spent": "316.17",
+      "orders_count": 9,
+      "created_at": "2025-06-29",
+      "default_address": {
+        "city": "Dubai",
+        "country": "United Arab Emirates"
+      }
+    },
+    {
+      "id": 2076,
+      "email": "customer76@example.com",
+      "total_spent": "323.33",
+      "orders_count": 11,
+      "created_at": "2025-12-02",
+      "default_address": {
+        "city": "Lahore",
+        "country": "Pakistan"
+      }
+    },
+    {
+      "id": 2077,
+      "email": "customer77@example.com",
+      "total_spent": "1510.62",
+      "orders_count": 10,
+      "created_at": "2025-10-06",
+      "default_address": {
+        "city": "London",
+        "country": "United Kingdom"
+      }
+    },
+    {
+      "id": 2078,
+      "email": "customer78@example.com",
+      "total_spent": "459.73",
+      "orders_count": 5,
+      "created_at": "2025-12-02",
+      "default_address": {
+        "city": "Karachi",
+        "country": "Pakistan"
+      }
+    },
+    {
+      "id": 2079,
+      "email": "customer79@example.com",
+      "total_spent": "281.73",
+      "orders_count": 2,
+      "created_at": "2025-10-21",
+      "default_address": {
+        "city": "Lahore",
+        "country": "Pakistan"
+      }
+    },
+    {
+      "id": 2080,
+      "email": "customer80@example.com",
+      "total_spent": "1495.72",
+      "orders_count": 9,
+      "created_at": "2025-11-29",
+      "default_address": {
+        "city": "Dubai",
+        "country": "United Arab Emirates"
+      }
+    },
+    {
+      "id": 2081,
+      "email": "customer81@example.com",
+      "total_spent": "188.46",
+      "orders_count": 9,
+      "created_at": "2025-11-11",
+      "default_address": {
+        "city": "New York",
+        "country": "United States"
+      }
+    },
+    {
+      "id": 2082,
+      "email": "customer82@example.com",
+      "total_spent": "1401.78",
+      "orders_count": 13,
+      "created_at": "2026-04-13",
+      "default_address": {
+        "city": "Sydney",
+        "country": "Australia"
+      }
+    },
+    {
+      "id": 2083,
+      "email": "customer83@example.com",
+      "total_spent": "1127.41",
+      "orders_count": 8,
+      "created_at": "2025-12-01",
+      "default_address": {
+        "city": "London",
+        "country": "United Kingdom"
+      }
+    },
+    {
+      "id": 2084,
+      "email": "customer84@example.com",
+      "total_spent": "1151.23",
+      "orders_count": 9,
+      "created_at": "2025-08-10",
+      "default_address": {
+        "city": "Toronto",
+        "country": "Canada"
+      }
+    },
+    {
+      "id": 2085,
+      "email": "customer85@example.com",
+      "total_spent": "1058.01",
+      "orders_count": 4,
+      "created_at": "2026-05-16",
+      "default_address": {
+        "city": "Toronto",
+        "country": "Canada"
+      }
+    },
+    {
+      "id": 2086,
+      "email": "customer86@example.com",
+      "total_spent": "1558.01",
+      "orders_count": 6,
+      "created_at": "2025-07-06",
+      "default_address": {
+        "city": "New York",
+        "country": "United States"
+      }
+    },
+    {
+      "id": 2087,
+      "email": "customer87@example.com",
+      "total_spent": "197.4",
+      "orders_count": 11,
+      "created_at": "2025-11-22",
+      "default_address": {
+        "city": "Dubai",
+        "country": "United Arab Emirates"
+      }
+    },
+    {
+      "id": 2088,
+      "email": "customer88@example.com",
+      "total_spent": "743.23",
+      "orders_count": 4,
+      "created_at": "2026-01-08",
+      "default_address": {
+        "city": "London",
+        "country": "United Kingdom"
+      }
+    },
+    {
+      "id": 2089,
+      "email": "customer89@example.com",
+      "total_spent": "1195.88",
+      "orders_count": 1,
+      "created_at": "2026-01-16",
+      "default_address": {
+        "city": "New York",
+        "country": "United States"
+      }
+    },
+    {
+      "id": 2090,
+      "email": "customer90@example.com",
+      "total_spent": "1975.55",
+      "orders_count": 10,
+      "created_at": "2025-11-07",
+      "default_address": {
+        "city": "Lahore",
+        "country": "Pakistan"
+      }
+    },
+    {
+      "id": 2091,
+      "email": "customer91@example.com",
+      "total_spent": "308.72",
+      "orders_count": 1,
+      "created_at": "2026-02-22",
+      "default_address": {
+        "city": "Dubai",
+        "country": "United Arab Emirates"
+      }
+    },
+    {
+      "id": 2092,
+      "email": "customer92@example.com",
+      "total_spent": "1377.01",
+      "orders_count": 3,
+      "created_at": "2026-05-09",
+      "default_address": {
+        "city": "Lahore",
+        "country": "Pakistan"
+      }
+    },
+    {
+      "id": 2093,
+      "email": "customer93@example.com",
+      "total_spent": "1484.37",
+      "orders_count": 4,
+      "created_at": "2025-08-08",
+      "default_address": {
+        "city": "Karachi",
+        "country": "Pakistan"
+      }
+    },
+    {
+      "id": 2094,
+      "email": "customer94@example.com",
+      "total_spent": "1740.13",
+      "orders_count": 14,
+      "created_at": "2026-01-25",
+      "default_address": {
+        "city": "Lahore",
+        "country": "Pakistan"
+      }
+    },
+    {
+      "id": 2095,
+      "email": "customer95@example.com",
+      "total_spent": "699.68",
+      "orders_count": 13,
+      "created_at": "2026-04-26",
+      "default_address": {
+        "city": "Karachi",
+        "country": "Pakistan"
+      }
+    },
+    {
+      "id": 2096,
+      "email": "customer96@example.com",
+      "total_spent": "911.12",
+      "orders_count": 1,
+      "created_at": "2026-01-03",
+      "default_address": {
+        "city": "New York",
+        "country": "United States"
+      }
+    },
+    {
+      "id": 2097,
+      "email": "customer97@example.com",
+      "total_spent": "1485.23",
+      "orders_count": 4,
+      "created_at": "2026-03-09",
+      "default_address": {
+        "city": "Lahore",
+        "country": "Pakistan"
+      }
+    },
+    {
+      "id": 2098,
+      "email": "customer98@example.com",
+      "total_spent": "1056.07",
+      "orders_count": 5,
+      "created_at": "2025-09-14",
+      "default_address": {
+        "city": "Dubai",
+        "country": "United Arab Emirates"
+      }
+    },
+    {
+      "id": 2099,
+      "email": "customer99@example.com",
+      "total_spent": "1253.62",
+      "orders_count": 3,
+      "created_at": "2025-07-01",
+      "default_address": {
+        "city": "London",
+        "country": "United Kingdom"
+      }
+    },
+    {
+      "id": 2100,
+      "email": "customer100@example.com",
+      "total_spent": "1343.16",
+      "orders_count": 7,
+      "created_at": "2025-08-27",
+      "default_address": {
+        "city": "Toronto",
+        "country": "Canada"
+      }
+    }
+  ]
+}
